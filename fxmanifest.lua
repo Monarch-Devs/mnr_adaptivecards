@@ -9,7 +9,7 @@ repository 'https://github.com/Monarch-Devs/mnr_adaptivecards'
 checker 'https://raw.githubusercontent.com/Monarch-Devs/mnr_adaptivecards/refs/heads/main/version.json'
 
 server_scripts {
-    '@ox_lib/init.lua',
+    '@mnr_api/api.lua',
     'config/*.lua',
     'server/*.lua',
 }

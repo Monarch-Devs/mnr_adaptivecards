@@ -1,7 +1,6 @@
 local config = require 'config.server'
 
--- Export used to show adaptive card to player during connection
--- The callback sends (true) if player accepts, (false) if declines.
+-- Export used to show adaptive card to player during connection, the callback sends (true) if player accepts, (false) if declines.
 ---@note WAIT IS MANDATORY TO LOAD CARD
 ---@param name string
 ---@param deferrals table
